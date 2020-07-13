@@ -17,6 +17,21 @@ Hal-hal yang dibutuhkan yaitu :
 
 # Kustomisasi template 
 
+Setelah mendownload template dari halam website SB Admin2, kemudian cari file tersebut seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/87363778-166c7c80-c59c-11ea-9cf6-2e5edb7678a4.png)
+
+Extract file tersebut seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/87363785-1a989a00-c59c-11ea-9f0e-7076acef3f77.png)
+
+Setelah selesai diextract rename nama folder menjadi assets, seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/87363807-297f4c80-c59c-11ea-9a92-ae2e916bac78.png)
+
+Kemudian copy folder tersebut ke dalam folder crud_ci4/public seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/87363793-1ff5e480-c59c-11ea-9391-d9821195ad0f.png)
 
 Pertama buat terlebih dahulu folder templates, dan buat juga file v_footer.php , v_head.php , v_header.php , v_sidebar.php dan v_topbar.php. Seperti berikut ini : 
 
