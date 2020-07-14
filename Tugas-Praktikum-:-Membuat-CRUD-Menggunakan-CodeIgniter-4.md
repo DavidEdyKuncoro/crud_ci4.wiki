@@ -2,6 +2,10 @@ Nama : David Edy Kuncoro
 
 NIM  : 1800016058
 
+Kelas Teori : C
+
+Kelas Praktikum : E
+
 ### Tugas Praktikum Teknologi WEB Lanjut..
 
 Sebelum masuk dalam langkah-langkah pembuatan CRUD dalam CodeIgniter 4
